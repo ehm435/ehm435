@@ -10,7 +10,7 @@ I enjoy building things that work whether it's an ELT pipeline, a data model, or
 
 - **Data & SQL:** dbt, Snowflake, BigQuery, DuckDB, and Advanced SQL.
 - **Languages:** Python, Java, C++, SQL.
-- **Visualization:** Power BI & Looker Studio.
+- **Visualization:** Power BI, Looker Studio, Seeq & AVEVA PI Vision.
 - **Security:** Network analysis (Cisco CCNA) and vulnerability detection.
 
 ---
